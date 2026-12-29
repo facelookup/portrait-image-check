@@ -1,0 +1,16 @@
+[package]
+name = "portrait-image-check"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["Face Lookup Team <support@facelookup.net>"]
+description = "Zero-dependency binary image header parser (PNG/JPEG/WebP/GIF) and portrait crop framing validator."
+license = "MIT"
+homepage = "https://facelookup.net/"
+repository = "https://github.com/facelookup/portrait-image-check"
+readme = "README.md"
+keywords = ["image", "portrait", "crop", "header", "validation"]
+categories = ["multimedia::images", "parsing"]
+exclude = [".DS_Store"]
+
+[dependencies]
